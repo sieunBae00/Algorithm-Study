@@ -54,3 +54,13 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 	<li><code>-100 &lt;= nums[i] &lt;= 100</code></li>
 	<li><code>nums</code> is sorted in <strong>non-decreasing</strong> order.</li>
 </ul>
+
+
+---
+
+### Idea
+
+주어지는 원소 배열이 '정렬된' 상태이므로 해시 테이블 등의 자료구조를 굳이 쓸 필요 없다. 투포인터를 이용한다.   
+   
+`curr == uniq` 이면: 중복, 다음 원소로 넘어간다.  
+`curr != uniq` 이면: 새로운 원소, `k` 개 이후의 값은 무엇이든 상관 없으므로 `uniq` 자리의 원소를 `curr+1` 자리로 덮어쓴다.  
