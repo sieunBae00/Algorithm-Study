@@ -35,3 +35,12 @@
 	<li><code>s</code> consists of only English letters and spaces <code>&#39; &#39;</code>.</li>
 	<li>There will be at least one word in <code>s</code>.</li>
 </ul>
+
+
+---
+
+### Idea
+
+구분자를 기준으로 문자열을 추출해 주는 `getline()` 함수를 이용한다.    
+**`getline()` 은 구분자를 만날 때까지 읽고, 해당 구분자 하나를 버린 후 즉시 반환한다.   
+   따라서 __연속된 공백__ 이 있을 경우, __`""` '빈 문자열'__ 이 추출된다.
