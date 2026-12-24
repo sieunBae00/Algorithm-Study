@@ -59,6 +59,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/sieunBae00/Algorithm-Study/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/sieunBae00/Algorithm-Study/tree/master/0151-reverse-words-in-a-string) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sieunBae00/Algorithm-Study/tree/master/0241-different-ways-to-add-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sieunBae00/Algorithm-Study/tree/master/0345-reverse-vowels-of-a-string) |
