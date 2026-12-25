@@ -59,3 +59,24 @@
 	<li><code>0 &lt;= digits[i] &lt;= 9</code></li>
 	<li><code>digits</code> does not contain any leading <code>0</code>&#39;s.</li>
 </ul>
+
+
+---
+
+### Idea
+
+자릿수 올림(`carry`) 가 발생할 수 있으므로 베열의 오른쪽부터 시작한다.    
+       
+- 🛑 조건문의 조건 순서   
+  처음에 `while()` 문의 조건 순서를 아래와 같이 했다가 런타임 에러가 발생했다.   
+
+``` cpp
+            while(digits[i] == 9 && i >= 0){
+```
+   
+조건이 여러 개일 경우 앞쪽부터 검사하는데, 배열의 모든 원소가 9일 때, `i=-1` 이 된 상황에서 `digits[i]` 에 접근하게 되면 문제가 발생한다.    
+다음과 같이 조건의 순서를 뒤바꾸어 해결하였다.    
+
+``` cpp
+            while(i >= 0 && digits[i] == 9){
+```
