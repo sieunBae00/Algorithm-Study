@@ -37,6 +37,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [2215-find-the-difference-of-two-arrays](https://github.com/sieunBae00/Algorithm-Study/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sieunBae00/Algorithm-Study/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sieunBae00/Algorithm-Study/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/sieunBae00/Algorithm-Study/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -87,6 +88,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0735-asteroid-collision](https://github.com/sieunBae00/Algorithm-Study/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/sieunBae00/Algorithm-Study/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/sieunBae00/Algorithm-Study/tree/master/2390-removing-stars-from-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/sieunBae00/Algorithm-Study/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -114,6 +116,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [2215-find-the-difference-of-two-arrays](https://github.com/sieunBae00/Algorithm-Study/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sieunBae00/Algorithm-Study/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sieunBae00/Algorithm-Study/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/sieunBae00/Algorithm-Study/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -124,6 +127,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0268-missing-number](https://github.com/sieunBae00/Algorithm-Study/tree/master/0268-missing-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sieunBae00/Algorithm-Study/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sieunBae00/Algorithm-Study/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [3842-toggle-light-bulbs](https://github.com/sieunBae00/Algorithm-Study/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
